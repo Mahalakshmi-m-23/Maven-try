@@ -8,6 +8,7 @@
     <version>1.0-SNAPSHOT</version>
     <packaging>jar</packaging>
 
+<<<<<<< HEAD
    <properties>
     <!-- Retain the Java version already used by the project -->
     <maven.compiler.source>17</maven.compiler.source>
@@ -18,6 +19,13 @@
     <sonar.host.url>http://localhost:9000</sonar.host.url>
 </properties>
 
+=======
+    <properties>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+>>>>>>> ff4af7f956c5cc8bee1462e04f0b88d220b295e1
 
     <dependencies>
         <dependency>
@@ -31,11 +39,32 @@
     <build>
         <plugins>
             <plugin>
+<<<<<<< HEAD
     <groupId>org.sonarsource.scanner.maven</groupId>
     <artifactId>sonar-maven-plugin</artifactId>
     <version>5.8.0.7211</version>
 		</plugin>
 
+=======
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.2.5</version>
+            </plugin>
+            <!-- Maven Jar Plugin to make the JAR executable -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-jar-plugin</artifactId>
+                <version>3.3.0</version>
+                <configuration>
+                    <archive>
+                        <manifest>
+                            <addClasspath>true</addClasspath>
+                            <mainClass>com.example.GradeCalculator</mainClass>
+                        </manifest>
+                    </archive>
+                </configuration>
+            </plugin>
+>>>>>>> ff4af7f956c5cc8bee1462e04f0b88d220b295e1
         </plugins>
     </build>
 </project>

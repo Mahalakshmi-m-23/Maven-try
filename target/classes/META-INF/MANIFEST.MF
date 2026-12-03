@@ -1,4 +1,8 @@
 Manifest-Version: 1.0
 Build-Jdk-Spec: 21
+<<<<<<< HEAD
+=======
+Main-Class: com.example.GradeCalculator
+>>>>>>> ff4af7f956c5cc8bee1462e04f0b88d220b295e1
 Created-By: Maven Integration for Eclipse
 

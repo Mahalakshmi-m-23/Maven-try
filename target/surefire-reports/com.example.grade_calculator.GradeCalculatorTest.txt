@@ -1,4 +1,8 @@
 -------------------------------------------------------------------------------
 Test set: com.example.grade_calculator.GradeCalculatorTest
 -------------------------------------------------------------------------------
+<<<<<<< HEAD
 Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.036 s -- in com.example.grade_calculator.GradeCalculatorTest
+=======
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.054 s -- in com.example.grade_calculator.GradeCalculatorTest
+>>>>>>> ff4af7f956c5cc8bee1462e04f0b88d220b295e1
